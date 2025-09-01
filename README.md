@@ -22,7 +22,7 @@ A simple command-line utitlity to generate Hanzi Worksheets. Optimized for the S
 
 Where to save the generated file.
 
-Default: `test.pdf`
+Default: `example.pdf`
 
 ### -c, --characters
 
